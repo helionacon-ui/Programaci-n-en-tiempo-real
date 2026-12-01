@@ -16,6 +16,14 @@ window.REELS = [
 "say": "En un minuto, lo esencial de del problema al programa. Objetivo: organizar el desarrollo de un programa, manejar con soltura los tipos, la memoria y las funciones de C++, y escribir algoritmos correctos desde el principio."
 },
 {
+"t": "img",
+"src": "reels-img/t1-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -56,16 +64,22 @@ window.REELS = [
 "say": "Vamos con qué hace C++ por ti y qué no. C++ es un lenguaje compilado : escribes.cpp, el compilador lo traduce a un programa que la máquina ejecuta directamente, y por eso es rápido y se usa en sistemas de tiempo real. La contrapartida: tú controlas la memoria."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Qué hace C++ por ti y qué no",
 "items": [
-"C++ es un lenguaje compilado : escribes .cpp , el compilador lo traduce a un programa que la…",
+"C++ es un lenguaje compilado : escribes .cpp , el compilador lo traduce a un…",
 "La contrapartida: tú controlas la memoria.",
-"Cada variable local vive en la pila (stack) y desaparece sola al acabar su bloque; lo que…"
+"Cada variable local vive en la pila (stack) y desaparece sola al acabar su…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: C++ es un lenguaje compilado : escribes.cpp, el compilador lo traduce a un programa que la máquina ejecuta directamente, y por eso es rápido y se usa en sistemas de tiempo real. La segunda: la contrapartida: tú controlas la memoria. Y la tercera: cada variable local vive en la pila (stack) y desaparece sola al acabar su bloque; lo que pides con new vive en el montón (heap) y solo se libera con delete."
+"say": "La primera idea es esta: C++ es un lenguaje compilado : escribes.cpp, el compilador lo traduce a un programa que la máquina ejecuta directamente, y por eso es rápido y se usa en sistemas de tiempo real. La segunda: la contrapartida: tú controlas la memoria. Y la tercera: cada variable local vive en la pila (stack) y desaparece sola al acabar su bloque; lo que pides con new vive en el montón (heap) y solo se libera con delete.",
+"_head": "En pocas ideas",
+"_items": [
+"C++ es un lenguaje compilado : escribes .cpp , el compilador lo traduce a un programa que la…",
+"La contrapartida: tú controlas la memoria.",
+"Cada variable local vive en la pila (stack) y desaparece sola al acabar su bloque; lo que…"
+]
 },
 {
 "t": "end",
@@ -95,16 +109,22 @@ window.REELS = [
 "say": "Vamos con paso de parámetros: valor, referencia y const. Cuando llamas a una función, ¿qué recibe? Por valor ( void f(int x) ) recibe una copia : lo que haga con ella no afecta al original."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Paso de parámetros: valor…",
 "items": [
 "Cuando llamas a una función, ¿qué recibe?",
-"Por valor ( void f(int x) ) recibe una copia : lo que haga con ella no afecta al original.",
+"Por valor ( void f(int x) ) recibe una copia : lo que haga con ella no afecta…",
 "Por referencia ( void f(int &x) ) recibe un alias del original: lo modifica."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: cuando llamas a una función, ¿qué recibe? La segunda: por valor ( void f(int x) ) recibe una copia : lo que haga con ella no afecta al original. Y la tercera: por referencia ( void f(int &x) ) recibe un alias del original: lo modifica."
+"say": "La primera idea es esta: cuando llamas a una función, ¿qué recibe? La segunda: por valor ( void f(int x) ) recibe una copia : lo que haga con ella no afecta al original. Y la tercera: por referencia ( void f(int &x) ) recibe un alias del original: lo modifica.",
+"_head": "En pocas ideas",
+"_items": [
+"Cuando llamas a una función, ¿qué recibe?",
+"Por valor ( void f(int x) ) recibe una copia : lo que haga con ella no afecta al original.",
+"Por referencia ( void f(int &x) ) recibe un alias del original: lo modifica."
+]
 },
 {
 "t": "end",
@@ -229,6 +249,14 @@ window.REELS = [
 "say": "En un minuto, lo esencial de la biblioteca estándar: string, vector y map. Objetivo: usar los contenedores y las funciones de la STL que entran en el examen, con la hoja de referencia de clases delante."
 },
 {
+"t": "img",
+"src": "reels-img/t2-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -269,16 +297,22 @@ window.REELS = [
 "say": "Vamos con los contenedores: quién guarda qué. La biblioteca estándar (STL) te da estructuras ya hechas. string : texto con operaciones ( size, substr, find, insert, erase ). vector : una lista que crece sola, con acceso rápido por posición. map : pares clave→valor ordenados por clave (ideal para contar palabras). Conviene saber la diferencia entre v[i] (rápido, pero no comprueba límites : fuera de rango es comportamiento indefinido) y v.at(i) (lanza una excepción out_of_range )."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Los contenedores: quién guarda…",
 "items": [
-"La biblioteca estándar (STL) te da estructuras ya hechas. string : texto con operaciones (…",
-"Conviene saber la diferencia entre v[i] (rápido, pero no comprueba límites : fuera de rango es…",
+"La biblioteca estándar (STL) te da estructuras ya hechas. string : texto con…",
+"Conviene saber la diferencia entre v[i] (rápido, pero no comprueba límites …",
 "Las posiciones empiezan en 0 ; find devuelve string::npos si no encuentra nada."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: la biblioteca estándar (STL) te da estructuras ya hechas. string : texto con operaciones ( size, substr, find, insert, erase ). vector : una lista que crece sola, con acceso rápido por posición. map : pares clave→valor ordenados por clave (ideal para contar palabras). La segunda: conviene saber la diferencia entre v[i] (rápido, pero no comprueba límites : fuera de rango es comportamiento indefinido) y v.at(i) (lanza una excepción out_of_range ). Y la tercera: las posiciones empiezan en 0; find devuelve string::npos si no encuentra nada."
+"say": "La primera idea es esta: la biblioteca estándar (STL) te da estructuras ya hechas. string : texto con operaciones ( size, substr, find, insert, erase ). vector : una lista que crece sola, con acceso rápido por posición. map : pares clave→valor ordenados por clave (ideal para contar palabras). La segunda: conviene saber la diferencia entre v[i] (rápido, pero no comprueba límites : fuera de rango es comportamiento indefinido) y v.at(i) (lanza una excepción out_of_range ). Y la tercera: las posiciones empiezan en 0; find devuelve string::npos si no encuentra nada.",
+"_head": "En pocas ideas",
+"_items": [
+"La biblioteca estándar (STL) te da estructuras ya hechas. string : texto con operaciones (…",
+"Conviene saber la diferencia entre v[i] (rápido, pero no comprueba límites : fuera de rango es…",
+"Las posiciones empiezan en 0 ; find devuelve string::npos si no encuentra nada."
+]
 },
 {
 "t": "end",
@@ -308,16 +342,22 @@ window.REELS = [
 "say": "Vamos con recorrer, ordenar y contar. Para recorrer un contenedor, el bucle de rango: for (const auto &x : v). Para ordenar: sort(v.begin(), v.end())."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Recorrer, ordenar y contar",
 "items": [
 "Para recorrer un contenedor, el bucle de rango: for (const auto &x : v) .",
 "Para ordenar: sort(v.begin(), v.end()) .",
-"Para contar elementos de una frase se usa un map<string,int> : m[palabra]++ crea la entrada…"
+"Para contar elementos de una frase se usa un map<string,int> : m[palabra]++…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: para recorrer un contenedor, el bucle de rango: for (const auto &x : v). La segunda: para ordenar: sort(v.begin(), v.end()). Y la tercera: para contar elementos de una frase se usa un map<string,int> : m[palabra]++ crea la entrada con 0 si no existía y suma 1."
+"say": "La primera idea es esta: para recorrer un contenedor, el bucle de rango: for (const auto &x : v). La segunda: para ordenar: sort(v.begin(), v.end()). Y la tercera: para contar elementos de una frase se usa un map<string,int> : m[palabra]++ crea la entrada con 0 si no existía y suma 1.",
+"_head": "En pocas ideas",
+"_items": [
+"Para recorrer un contenedor, el bucle de rango: for (const auto &x : v) .",
+"Para ordenar: sort(v.begin(), v.end()) .",
+"Para contar elementos de una frase se usa un map<string,int> : m[palabra]++ crea la entrada…"
+]
 },
 {
 "t": "end",
@@ -450,6 +490,14 @@ window.REELS = [
 "say": "En un minuto, lo esencial de programación basada en objetos. Objetivo: escribir clases bien formadas: atributos privados, constructores, métodos const, sobrecarga de operadores y gestión de recursos."
 },
 {
+"t": "img",
+"src": "reels-img/t3-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -490,16 +538,22 @@ window.REELS = [
 "say": "Vamos con clase, objeto y constructor. Una clase es un molde: agrupa atributos (datos) y métodos (funciones que trabajan con ellos). Un objeto es una pieza fabricada con ese molde."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Clase, objeto y constructor",
 "items": [
-"Una clase es un molde: agrupa atributos (datos) y métodos (funciones que trabajan con ellos).",
+"Una clase es un molde: agrupa atributos (datos) y métodos (funciones que…",
 "Un objeto es una pieza fabricada con ese molde.",
-"Los atributos se declaran private (nadie de fuera los toca) y se ofrece acceso con métodos…"
+"Los atributos se declaran private (nadie de fuera los toca) y se ofrece acceso…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: una clase es un molde: agrupa atributos (datos) y métodos (funciones que trabajan con ellos). La segunda: un objeto es una pieza fabricada con ese molde. Y la tercera: los atributos se declaran private (nadie de fuera los toca) y se ofrece acceso con métodos get/set (los get son const : prometen no modificar el objeto)."
+"say": "La primera idea es esta: una clase es un molde: agrupa atributos (datos) y métodos (funciones que trabajan con ellos). La segunda: un objeto es una pieza fabricada con ese molde. Y la tercera: los atributos se declaran private (nadie de fuera los toca) y se ofrece acceso con métodos get/set (los get son const : prometen no modificar el objeto).",
+"_head": "En pocas ideas",
+"_items": [
+"Una clase es un molde: agrupa atributos (datos) y métodos (funciones que trabajan con ellos).",
+"Un objeto es una pieza fabricada con ese molde.",
+"Los atributos se declaran private (nadie de fuera los toca) y se ofrece acceso con métodos…"
+]
 },
 {
 "t": "end",
@@ -529,16 +583,22 @@ window.REELS = [
 "say": "Vamos con sobrecarga de operadores y orden de vida. Puedes enseñar a tu clase a usar los operadores normales: operator+ para sumar dos puntos, operator== para compararlos, operator<< (como función amiga) para imprimirlos con cout. Regla útil para trazar un programa: los objetos se construyen en el orden en que se declaran y se destruyen en orden inverso (el último en crearse es el primero en destruirse)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Sobrecarga de operadores y…",
 "items": [
-"Puedes enseñar a tu clase a usar los operadores normales: operator+ para sumar dos puntos…",
-"Regla útil para trazar un programa: los objetos se construyen en el orden en que se declaran y…",
-"Al copiar ( Punto c(b); o pasar por valor) se llama al constructor de copia; si la clase tiene…"
+"Puedes enseñar a tu clase a usar los operadores normales: operator+ para sumar…",
+"Regla útil para trazar un programa: los objetos se construyen en el orden en…",
+"Al copiar ( Punto c(b); o pasar por valor) se llama al constructor de copia; si…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: puedes enseñar a tu clase a usar los operadores normales: operator+ para sumar dos puntos, operator== para compararlos, operator<< (como función amiga) para imprimirlos con cout. La segunda: regla útil para trazar un programa: los objetos se construyen en el orden en que se declaran y se destruyen en orden inverso (el último en crearse es el primero en destruirse). Y la tercera: al copiar ( Punto c(b); o pasar por valor) se llama al constructor de copia; si la clase tiene punteros, hay que escribir uno propio (copia profunda) o dos objetos compartirían la misma memoria."
+"say": "La primera idea es esta: puedes enseñar a tu clase a usar los operadores normales: operator+ para sumar dos puntos, operator== para compararlos, operator<< (como función amiga) para imprimirlos con cout. La segunda: regla útil para trazar un programa: los objetos se construyen en el orden en que se declaran y se destruyen en orden inverso (el último en crearse es el primero en destruirse). Y la tercera: al copiar ( Punto c(b); o pasar por valor) se llama al constructor de copia; si la clase tiene punteros, hay que escribir uno propio (copia profunda) o dos objetos compartirían la misma memoria.",
+"_head": "En pocas ideas",
+"_items": [
+"Puedes enseñar a tu clase a usar los operadores normales: operator+ para sumar dos puntos…",
+"Regla útil para trazar un programa: los objetos se construyen en el orden en que se declaran y…",
+"Al copiar ( Punto c(b); o pasar por valor) se llama al constructor de copia; si la clase tiene…"
+]
 },
 {
 "t": "end",
@@ -702,16 +762,30 @@ window.REELS = [
 "say": "Vamos con herencia y métodos virtuales. Una clase derivada hereda atributos y métodos de la base y añade o cambia los suyos ( class Circulo : public Figura ). El polimorfismo permite tratar objetos distintos por su interfaz común: un vector<Figura*> puede contener círculos y rectángulos, y al llamar f->area() se ejecuta la versión del objeto real, no la del puntero."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t4-2.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
+},
+{
+"t": "mapa",
+"head": "Herencia y métodos virtuales",
 "items": [
-"Una clase derivada hereda atributos y métodos de la base y añade o cambia los suyos ( class…",
-"El polimorfismo permite tratar objetos distintos por su interfaz común: un vector<Figura*>…",
+"Una clase derivada hereda atributos y métodos de la base y añade o cambia los…",
+"El polimorfismo permite tratar objetos distintos por su interfaz común: un…",
 "Esto solo funciona si el método es virtual en la base."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: una clase derivada hereda atributos y métodos de la base y añade o cambia los suyos ( class Circulo : public Figura ). La segunda: el polimorfismo permite tratar objetos distintos por su interfaz común: un vector<Figura*> puede contener círculos y rectángulos, y al llamar f->area() se ejecuta la versión del objeto real, no la del puntero. Y la tercera: esto solo funciona si el método es virtual en la base."
+"say": "La primera idea es esta: una clase derivada hereda atributos y métodos de la base y añade o cambia los suyos ( class Circulo : public Figura ). La segunda: el polimorfismo permite tratar objetos distintos por su interfaz común: un vector<Figura*> puede contener círculos y rectángulos, y al llamar f->area() se ejecuta la versión del objeto real, no la del puntero. Y la tercera: esto solo funciona si el método es virtual en la base.",
+"_head": "En pocas ideas",
+"_items": [
+"Una clase derivada hereda atributos y métodos de la base y añade o cambia los suyos ( class…",
+"El polimorfismo permite tratar objetos distintos por su interfaz común: un vector<Figura*>…",
+"Esto solo funciona si el método es virtual en la base."
+]
 },
 {
 "t": "end",
@@ -741,16 +815,22 @@ window.REELS = [
 "say": "Vamos con el destructor virtual. Si borras un objeto derivado a través de un puntero a la base ( Figura *f = new Circulo(2); delete f; ), C++ decide qué destructor llamar según el tipo del puntero, salvo que el destructor sea virtual. Sin virtual se ejecuta solo ~Figura() y el ~Circulo() no, así que lo propio del círculo (por ejemplo memoria dinámica) no se libera : fuga de memoria o comportamiento indefinido."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "El destructor virtual",
 "items": [
-"Si borras un objeto derivado a través de un puntero a la base ( Figura *f = new Circulo(2)…",
-"Sin virtual se ejecuta solo ~Figura() y el ~Circulo() no, así que lo propio del círculo (por…",
+"Si borras un objeto derivado a través de un puntero a la base ( Figura *f = new…",
+"Sin virtual se ejecuta solo ~Figura() y el ~Circulo() no, así que lo propio del…",
 "Regla: toda clase pensada para ser base de otras lleva destructor virtual ."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: si borras un objeto derivado a través de un puntero a la base ( Figura *f = new Circulo(2); delete f; ), C++ decide qué destructor llamar según el tipo del puntero, salvo que el destructor sea virtual. La segunda: sin virtual se ejecuta solo ~Figura() y el ~Circulo() no, así que lo propio del círculo (por ejemplo memoria dinámica) no se libera : fuga de memoria o comportamiento indefinido. Y la tercera: regla: toda clase pensada para ser base de otras lleva destructor virtual."
+"say": "La primera idea es esta: si borras un objeto derivado a través de un puntero a la base ( Figura *f = new Circulo(2); delete f; ), C++ decide qué destructor llamar según el tipo del puntero, salvo que el destructor sea virtual. La segunda: sin virtual se ejecuta solo ~Figura() y el ~Circulo() no, así que lo propio del círculo (por ejemplo memoria dinámica) no se libera : fuga de memoria o comportamiento indefinido. Y la tercera: regla: toda clase pensada para ser base de otras lleva destructor virtual.",
+"_head": "En pocas ideas",
+"_items": [
+"Si borras un objeto derivado a través de un puntero a la base ( Figura *f = new Circulo(2)…",
+"Sin virtual se ejecuta solo ~Figura() y el ~Circulo() no, así que lo propio del círculo (por…",
+"Regla: toda clase pensada para ser base de otras lleva destructor virtual ."
+]
 },
 {
 "t": "end",
@@ -826,15 +906,20 @@ window.REELS = [
 "say": "Vamos con coste del polimorfismo. Una llamada virtual se resuelve en tiempo de ejecución con una tabla de funciones. Tiene un pequeño coste, que en sistemas de tiempo real puede importar y ha de tenerse en cuenta."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Coste del polimorfismo",
 "items": [
-"Una llamada virtual se resuelve en tiempo de ejecución con una tabla de funciones.",
-"Tiene un pequeño coste, que en sistemas de tiempo real puede importar y ha de tenerse en…"
+"Una llamada virtual se resuelve en tiempo de ejecución con una tabla de…",
+"Tiene un pequeño coste, que en sistemas de tiempo real puede importar y ha de…"
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: una llamada virtual se resuelve en tiempo de ejecución con una tabla de funciones. La segunda: tiene un pequeño coste, que en sistemas de tiempo real puede importar y ha de tenerse en cuenta."
+"say": "La primera idea es esta: una llamada virtual se resuelve en tiempo de ejecución con una tabla de funciones. La segunda: tiene un pequeño coste, que en sistemas de tiempo real puede importar y ha de tenerse en cuenta.",
+"_head": "En pocas ideas",
+"_items": [
+"Una llamada virtual se resuelve en tiempo de ejecución con una tabla de funciones.",
+"Tiene un pequeño coste, que en sistemas de tiempo real puede importar y ha de tenerse en…"
+]
 },
 {
 "t": "end",
@@ -951,16 +1036,22 @@ window.REELS = [
 "say": "Vamos con qué es un hilo y para qué sirve. Un hilo es una línea de ejecución dentro de un programa. Con varios hilos, el programa puede hacer cosas a la vez (en varios núcleos) o repartir el tiempo de un núcleo entre ellas."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Qué es un hilo y para qué sirve",
 "items": [
 "Un hilo es una línea de ejecución dentro de un programa.",
-"Con varios hilos, el programa puede hacer cosas a la vez (en varios núcleos) o repartir el…",
-"Se lanza con thread h(funcion, args…) y se espera su final con h.join() (si no se hace join …"
+"Con varios hilos, el programa puede hacer cosas a la vez (en varios núcleos) o…",
+"Se lanza con thread h(funcion, args…) y se espera su final con h.join() (si no…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un hilo es una línea de ejecución dentro de un programa. La segunda: con varios hilos, el programa puede hacer cosas a la vez (en varios núcleos) o repartir el tiempo de un núcleo entre ellas. Y la tercera: se lanza con thread h(funcion, args…) y se espera su final con h.join() (si no se hace join, el programa se aborta)."
+"say": "La primera idea es esta: un hilo es una línea de ejecución dentro de un programa. La segunda: con varios hilos, el programa puede hacer cosas a la vez (en varios núcleos) o repartir el tiempo de un núcleo entre ellas. Y la tercera: se lanza con thread h(funcion, args…) y se espera su final con h.join() (si no se hace join, el programa se aborta).",
+"_head": "En pocas ideas",
+"_items": [
+"Un hilo es una línea de ejecución dentro de un programa.",
+"Con varios hilos, el programa puede hacer cosas a la vez (en varios núcleos) o repartir el…",
+"Se lanza con thread h(funcion, args…) y se espera su final con h.join() (si no se hace join …"
+]
 },
 {
 "t": "end",
@@ -990,16 +1081,30 @@ window.REELS = [
 "say": "Vamos con condiciones de carrera y ley de Amdahl. Cuando dos hilos modifican la misma variable sin protección hay una condición de carrera : ++n no es una operación única, sino leer, sumar y escribir, y dos hilos pueden leer el mismo valor y pisarse (se pierden incrementos). El resultado es impredecible y cambia de una ejecución a otra."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "img",
+"src": "reels-img/t5-3.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
+},
+{
+"t": "mapa",
+"head": "Condiciones de carrera y ley de…",
 "items": [
-"Cuando dos hilos modifican la misma variable sin protección hay una condición de carrera : ++n…",
+"Cuando dos hilos modifican la misma variable sin protección hay una condición…",
 "El resultado es impredecible y cambia de una ejecución a otra.",
 "Se arregla con exclusión mutua ( mutex ) o con tipos atomic ."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: cuando dos hilos modifican la misma variable sin protección hay una condición de carrera : ++n no es una operación única, sino leer, sumar y escribir, y dos hilos pueden leer el mismo valor y pisarse (se pierden incrementos). La segunda: el resultado es impredecible y cambia de una ejecución a otra. Y la tercera: se arregla con exclusión mutua ( mutex ) o con tipos atomic."
+"say": "La primera idea es esta: cuando dos hilos modifican la misma variable sin protección hay una condición de carrera : ++n no es una operación única, sino leer, sumar y escribir, y dos hilos pueden leer el mismo valor y pisarse (se pierden incrementos). La segunda: el resultado es impredecible y cambia de una ejecución a otra. Y la tercera: se arregla con exclusión mutua ( mutex ) o con tipos atomic.",
+"_head": "En pocas ideas",
+"_items": [
+"Cuando dos hilos modifican la misma variable sin protección hay una condición de carrera : ++n…",
+"El resultado es impredecible y cambia de una ejecución a otra.",
+"Se arregla con exclusión mutua ( mutex ) o con tipos atomic ."
+]
 },
 {
 "t": "end",
@@ -1083,15 +1188,20 @@ window.REELS = [
 "say": "Vamos con atomicidad. std::atomic garantiza que una operación de lectura o escritura sobre una variable se hace de forma indivisible. Es más ligero que un mutex para una sola variable."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Atomicidad",
 "items": [
-"std::atomic garantiza que una operación de lectura o escritura sobre una variable se hace de…",
+"std::atomic garantiza que una operación de lectura o escritura sobre una…",
 "Es más ligero que un mutex para una sola variable."
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: std::atomic garantiza que una operación de lectura o escritura sobre una variable se hace de forma indivisible. La segunda: es más ligero que un mutex para una sola variable."
+"say": "La primera idea es esta: std::atomic garantiza que una operación de lectura o escritura sobre una variable se hace de forma indivisible. La segunda: es más ligero que un mutex para una sola variable.",
+"_head": "En pocas ideas",
+"_items": [
+"std::atomic garantiza que una operación de lectura o escritura sobre una variable se hace de…",
+"Es más ligero que un mutex para una sola variable."
+]
 },
 {
 "t": "end",
@@ -1168,6 +1278,14 @@ window.REELS = [
 "say": "En un minuto, lo esencial de sincronización: mutex, variables de condición y monitores. Objetivo: proteger los datos compartidos, hacer que un hilo espere a otro y diseñar clases seguras entre hilos (monitores)."
 },
 {
+"t": "img",
+"src": "reels-img/t6-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -1208,16 +1326,22 @@ window.REELS = [
 "say": "Vamos con exclusión mutua con mutex. Una sección crítica es un trozo de código que solo un hilo puede ejecutar a la vez (porque toca datos compartidos). Se protege con un mutex (de «exclusión mutua»): el hilo que lo tiene bloqueado ejecuta y los demás esperan a que lo suelte."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Exclusión mutua con mutex",
 "items": [
-"Una sección crítica es un trozo de código que solo un hilo puede ejecutar a la vez (porque…",
-"Se protege con un mutex (de «exclusión mutua»): el hilo que lo tiene bloqueado ejecuta y los…",
-"Lo más seguro es lock_guard<mutex> lk(m); : bloquea al crearse y desbloquea solo al salir del…"
+"Una sección crítica es un trozo de código que solo un hilo puede ejecutar a la…",
+"Se protege con un mutex (de «exclusión mutua»): el hilo que lo tiene bloqueado…",
+"Lo más seguro es lock_guard<mutex> lk(m); : bloquea al crearse y desbloquea…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: una sección crítica es un trozo de código que solo un hilo puede ejecutar a la vez (porque toca datos compartidos). La segunda: se protege con un mutex (de «exclusión mutua»): el hilo que lo tiene bloqueado ejecuta y los demás esperan a que lo suelte. Y la tercera: lo más seguro es lock_guard<mutex> lk(m); : bloquea al crearse y desbloquea solo al salir del ámbito, incluso si hay una excepción."
+"say": "La primera idea es esta: una sección crítica es un trozo de código que solo un hilo puede ejecutar a la vez (porque toca datos compartidos). La segunda: se protege con un mutex (de «exclusión mutua»): el hilo que lo tiene bloqueado ejecuta y los demás esperan a que lo suelte. Y la tercera: lo más seguro es lock_guard<mutex> lk(m); : bloquea al crearse y desbloquea solo al salir del ámbito, incluso si hay una excepción.",
+"_head": "En pocas ideas",
+"_items": [
+"Una sección crítica es un trozo de código que solo un hilo puede ejecutar a la vez (porque…",
+"Se protege con un mutex (de «exclusión mutua»): el hilo que lo tiene bloqueado ejecuta y los…",
+"Lo más seguro es lock_guard<mutex> lk(m); : bloquea al crearse y desbloquea solo al salir del…"
+]
 },
 {
 "t": "end",
@@ -1247,16 +1371,22 @@ window.REELS = [
 "say": "Vamos con productor–consumidor con variable de condición. Un hilo produce datos y otro los consume, intercambiándolos por un buffer de tamaño máximo N. Si el buffer está lleno, el productor debe esperar; si está vacío, el consumidor."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Productor–consumidor con…",
 "items": [
-"Un hilo produce datos y otro los consume , intercambiándolos por un buffer de tamaño máximo N.",
-"Si el buffer está lleno, el productor debe esperar ; si está vacío, el consumidor.",
-"Esperar mirando todo el rato malgasta la CPU; en su lugar se usa una variable de condición (…"
+"Un hilo produce datos y otro los consume , intercambiándolos por un buffer de…",
+"Si el buffer está lleno, el productor debe esperar ; si está vacío, el…",
+"Esperar mirando todo el rato malgasta la CPU; en su lugar se usa una variable…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un hilo produce datos y otro los consume, intercambiándolos por un buffer de tamaño máximo N. La segunda: si el buffer está lleno, el productor debe esperar; si está vacío, el consumidor. Y la tercera: esperar mirando todo el rato malgasta la CPU; en su lugar se usa una variable de condición ( cv.wait(lk, condicion) ): el hilo se duerme hasta que otro llame a cv.notify_all(), y al despertar vuelve a comprobar la condición."
+"say": "La primera idea es esta: un hilo produce datos y otro los consume, intercambiándolos por un buffer de tamaño máximo N. La segunda: si el buffer está lleno, el productor debe esperar; si está vacío, el consumidor. Y la tercera: esperar mirando todo el rato malgasta la CPU; en su lugar se usa una variable de condición ( cv.wait(lk, condicion) ): el hilo se duerme hasta que otro llame a cv.notify_all(), y al despertar vuelve a comprobar la condición.",
+"_head": "En pocas ideas",
+"_items": [
+"Un hilo produce datos y otro los consume , intercambiándolos por un buffer de tamaño máximo N.",
+"Si el buffer está lleno, el productor debe esperar ; si está vacío, el consumidor.",
+"Esperar mirando todo el rato malgasta la CPU; en su lugar se usa una variable de condición (…"
+]
 },
 {
 "t": "end",
@@ -1340,15 +1470,20 @@ window.REELS = [
 "say": "Vamos con monitores. Un monitor es una clase que encapsula los datos y sus mutex. Los métodos públicos bloquean automáticamente, de forma que el acceso concurrente queda controlado."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Monitores",
 "items": [
 "Un monitor es una clase que encapsula los datos y sus mutex.",
-"Los métodos públicos bloquean automáticamente, de forma que el acceso concurrente queda…"
+"Los métodos públicos bloquean automáticamente, de forma que el acceso…"
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un monitor es una clase que encapsula los datos y sus mutex. La segunda: los métodos públicos bloquean automáticamente, de forma que el acceso concurrente queda controlado."
+"say": "La primera idea es esta: un monitor es una clase que encapsula los datos y sus mutex. La segunda: los métodos públicos bloquean automáticamente, de forma que el acceso concurrente queda controlado.",
+"_head": "En pocas ideas",
+"_items": [
+"Un monitor es una clase que encapsula los datos y sus mutex.",
+"Los métodos públicos bloquean automáticamente, de forma que el acceso concurrente queda…"
+]
 },
 {
 "t": "end",
@@ -1425,6 +1560,14 @@ window.REELS = [
 "say": "En un minuto, lo esencial de el planificador del sistema operativo. Objetivo: explicar el ciclo de vida de un proceso, los eventos de planificación, el cambio de contexto y los algoritmos clásicos de planificación."
 },
 {
+"t": "img",
+"src": "reels-img/t7-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -1465,16 +1608,22 @@ window.REELS = [
 "say": "Vamos con qué mide un planificador. Con un solo procesador y varios procesos, el planificador decide a quién le toca la CPU. La clave de todos los problemas: dibuja el diagrama de Gantt (una línea de tiempo con quién ejecuta en cada instante) y de él salen todos los tiempos."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Qué mide un planificador",
 "items": [
-"Con un solo procesador y varios procesos, el planificador decide a quién le toca la CPU.",
-"Para comparar políticas se usan tres tiempos por proceso: retorno (desde que llega hasta que…",
-"La clave de todos los problemas: dibuja el diagrama de Gantt (una línea de tiempo con quién…"
+"Con un solo procesador y varios procesos, el planificador decide a quién le…",
+"Para comparar políticas se usan tres tiempos por proceso: retorno (desde que…",
+"La clave de todos los problemas: dibuja el diagrama de Gantt (una línea de…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: con un solo procesador y varios procesos, el planificador decide a quién le toca la CPU. La segunda: para comparar políticas se usan tres tiempos por proceso: retorno (desde que llega hasta que acaba), espera (el tiempo que pasa listo sin ejecutarse) y respuesta (desde que llega hasta que empieza a ejecutarse por primera vez): t_{ret}=t_{fin}-t_{lleg}, t_{esp}=t_{ret}-t_{CPU}, t_{resp}=t_{1.ªejec}-t_{lleg}. Y la tercera: la clave de todos los problemas: dibuja el diagrama de Gantt (una línea de tiempo con quién ejecuta en cada instante) y de él salen todos los tiempos."
+"say": "La primera idea es esta: con un solo procesador y varios procesos, el planificador decide a quién le toca la CPU. La segunda: para comparar políticas se usan tres tiempos por proceso: retorno (desde que llega hasta que acaba), espera (el tiempo que pasa listo sin ejecutarse) y respuesta (desde que llega hasta que empieza a ejecutarse por primera vez): t_{ret}=t_{fin}-t_{lleg}, t_{esp}=t_{ret}-t_{CPU}, t_{resp}=t_{1.ªejec}-t_{lleg}. Y la tercera: la clave de todos los problemas: dibuja el diagrama de Gantt (una línea de tiempo con quién ejecuta en cada instante) y de él salen todos los tiempos.",
+"_head": "En pocas ideas",
+"_items": [
+"Con un solo procesador y varios procesos, el planificador decide a quién le toca la CPU.",
+"Para comparar políticas se usan tres tiempos por proceso: retorno (desde que llega hasta que…",
+"La clave de todos los problemas: dibuja el diagrama de Gantt (una línea de tiempo con quién…"
+]
 },
 {
 "t": "end",
@@ -1504,16 +1653,22 @@ window.REELS = [
 "say": "Vamos con FCFS, SJF y Round-Robin en una frase. FCFS: el primero que llega es el primero que se ejecuta, y termina sin interrupción; sencillo, pero un proceso largo retrasa a todos (efecto convoy). SJF : de los listos, ejecuta el más corto; minimiza el tiempo medio de espera, pero los largos pueden no ejecutarse nunca (inanición)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "FCFS, SJF y Round-Robin en una…",
 "items": [
-"FCFS: el primero que llega es el primero que se ejecuta, y termina sin interrupción; sencillo…",
-"SJF : de los listos, ejecuta el más corto; minimiza el tiempo medio de espera, pero los largos…",
-"Round-Robin con cuanto q: cada proceso ejecuta como mucho q y vuelve al final de la cola; da…"
+"FCFS: el primero que llega es el primero que se ejecuta, y termina sin…",
+"SJF : de los listos, ejecuta el más corto; minimiza el tiempo medio de espera…",
+"Round-Robin con cuanto q: cada proceso ejecuta como mucho q y vuelve al final…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: FCFS: el primero que llega es el primero que se ejecuta, y termina sin interrupción; sencillo, pero un proceso largo retrasa a todos (efecto convoy). La segunda: SJF : de los listos, ejecuta el más corto; minimiza el tiempo medio de espera, pero los largos pueden no ejecutarse nunca (inanición). Y la tercera: round-Robin con cuanto q: cada proceso ejecuta como mucho q y vuelve al final de la cola; da mejor respuesta, con más cambios de contexto."
+"say": "La primera idea es esta: FCFS: el primero que llega es el primero que se ejecuta, y termina sin interrupción; sencillo, pero un proceso largo retrasa a todos (efecto convoy). La segunda: SJF : de los listos, ejecuta el más corto; minimiza el tiempo medio de espera, pero los largos pueden no ejecutarse nunca (inanición). Y la tercera: round-Robin con cuanto q: cada proceso ejecuta como mucho q y vuelve al final de la cola; da mejor respuesta, con más cambios de contexto.",
+"_head": "En pocas ideas",
+"_items": [
+"FCFS: el primero que llega es el primero que se ejecuta, y termina sin interrupción; sencillo…",
+"SJF : de los listos, ejecuta el más corto; minimiza el tiempo medio de espera, pero los largos…",
+"Round-Robin con cuanto q: cada proceso ejecuta como mucho q y vuelve al final de la cola; da…"
+]
 },
 {
 "t": "end",
@@ -1676,6 +1831,14 @@ window.REELS = [
 "say": "En un minuto, lo esencial de planificación en tiempo real: RM, DM, EDF y ejecutivo cíclico. Objetivo: modelar un sistema de tareas periódicas, asignar prioridades, comprobar si el sistema es planificable y construir un ejecutivo cíclico."
 },
 {
+"t": "img",
+"src": "reels-img/t8-1.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
+},
+{
 "t": "steps",
 "head": "Paso a paso",
 "items": [
@@ -1716,16 +1879,22 @@ window.REELS = [
 "say": "Vamos con utilización y las dos cotas. Una tarea periódica τ_{i} tiene un coste C_{i} (tiempo de CPU) y un periodo T_{i}. La fracción de CPU que usa es C_{i}/T_{i}; la suma es la utilización U=Σ C_{i}/T_{i}."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Utilización y las dos cotas",
 "items": [
-"Una tarea periódica τ_{i} tiene un coste C_{i} (tiempo de CPU) y un periodo T_{i}.",
-"La fracción de CPU que usa es C_{i}/T_{i}; la suma es la utilización U=Σ C_{i}/T_{i}.",
+"Una tarea periódica τ_{i} tiene un coste C_{i} (tiempo de CPU) y un periodo…",
+"La fracción de CPU que usa es C_{i}/T_{i}; la suma es la utilización U=Σ…",
 "Si U>1 es imposible planificar nada."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: una tarea periódica τ_{i} tiene un coste C_{i} (tiempo de CPU) y un periodo T_{i}. La segunda: la fracción de CPU que usa es C_{i}/T_{i}; la suma es la utilización U=Σ C_{i}/T_{i}. Y la tercera: si U>1 es imposible planificar nada."
+"say": "La primera idea es esta: una tarea periódica τ_{i} tiene un coste C_{i} (tiempo de CPU) y un periodo T_{i}. La segunda: la fracción de CPU que usa es C_{i}/T_{i}; la suma es la utilización U=Σ C_{i}/T_{i}. Y la tercera: si U>1 es imposible planificar nada.",
+"_head": "En pocas ideas",
+"_items": [
+"Una tarea periódica τ_{i} tiene un coste C_{i} (tiempo de CPU) y un periodo T_{i}.",
+"La fracción de CPU que usa es C_{i}/T_{i}; la suma es la utilización U=Σ C_{i}/T_{i}.",
+"Si U>1 es imposible planificar nada."
+]
 },
 {
 "t": "end",
@@ -1755,16 +1924,22 @@ window.REELS = [
 "say": "Vamos con ejecutivo cíclico: hiperperiodo y marco. Un ejecutivo cíclico repite una tabla fija de ejecución. Se diseña así: el hiperperiodo H=mcm(T_{i}) es lo que tarda en repetirse todo; el marco f debe dividir a todos los periodos (f| T_{i}) y ser al menos el mayor coste (f≥máx C_{i}, así cabe cualquier tarea entera); hay H/f marcos por hiperperiodo."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Ejecutivo cíclico: hiperperiodo…",
 "items": [
 "Un ejecutivo cíclico repite una tabla fija de ejecución.",
-"Se diseña así: el hiperperiodo H=mcm(T_{i}) es lo que tarda en repetirse todo; el marco f debe…",
+"Se diseña así: el hiperperiodo H=mcm(T_{i}) es lo que tarda en repetirse todo…",
 "Una elección cómoda es f=mcd(T_{i}) si cumple f≥máx C_{i}."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un ejecutivo cíclico repite una tabla fija de ejecución. La segunda: se diseña así: el hiperperiodo H=mcm(T_{i}) es lo que tarda en repetirse todo; el marco f debe dividir a todos los periodos (f| T_{i}) y ser al menos el mayor coste (f≥máx C_{i}, así cabe cualquier tarea entera); hay H/f marcos por hiperperiodo. Y la tercera: una elección cómoda es f=mcd(T_{i}) si cumple f≥máx C_{i}."
+"say": "La primera idea es esta: un ejecutivo cíclico repite una tabla fija de ejecución. La segunda: se diseña así: el hiperperiodo H=mcm(T_{i}) es lo que tarda en repetirse todo; el marco f debe dividir a todos los periodos (f| T_{i}) y ser al menos el mayor coste (f≥máx C_{i}, así cabe cualquier tarea entera); hay H/f marcos por hiperperiodo. Y la tercera: una elección cómoda es f=mcd(T_{i}) si cumple f≥máx C_{i}.",
+"_head": "En pocas ideas",
+"_items": [
+"Un ejecutivo cíclico repite una tabla fija de ejecución.",
+"Se diseña así: el hiperperiodo H=mcm(T_{i}) es lo que tarda en repetirse todo; el marco f debe…",
+"Una elección cómoda es f=mcd(T_{i}) si cumple f≥máx C_{i}."
+]
 },
 {
 "t": "end",
@@ -1841,8 +2016,8 @@ window.REELS = [
 "say": "Vamos con earliest Deadline First (EDF). Asigna la prioridad según el plazo más próximo, de forma dinámica. Si la utilización es menor o igual que 1, EDF planifica el conjunto."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Earliest Deadline First (EDF)",
 "items": [
 "Asigna la prioridad según el plazo más próximo, de forma dinámica.",
 "Si la utilización es menor o igual que 1, EDF planifica el conjunto.",
@@ -1850,7 +2025,13 @@ window.REELS = [
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: asigna la prioridad según el plazo más próximo, de forma dinámica. La segunda: si la utilización es menor o igual que 1, EDF planifica el conjunto. Y la tercera: su inconveniente es la complejidad y el comportamiento tras una sobrecarga."
+"say": "La primera idea es esta: asigna la prioridad según el plazo más próximo, de forma dinámica. La segunda: si la utilización es menor o igual que 1, EDF planifica el conjunto. Y la tercera: su inconveniente es la complejidad y el comportamiento tras una sobrecarga.",
+"_head": "En pocas ideas",
+"_items": [
+"Asigna la prioridad según el plazo más próximo, de forma dinámica.",
+"Si la utilización es menor o igual que 1, EDF planifica el conjunto.",
+"Su inconveniente es la complejidad y el comportamiento tras una sobrecarga."
+]
 },
 {
 "t": "text",
@@ -1888,15 +2069,20 @@ window.REELS = [
 "say": "Vamos con ejecutivo cíclico. Un ejecutivo cíclico reparte las tareas en un plan fijo sobre un ciclo menor, repetido. Es sencillo y predecible, pero poco flexible frente a cambios."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Ejecutivo cíclico",
 "items": [
-"Un ejecutivo cíclico reparte las tareas en un plan fijo sobre un ciclo menor, repetido.",
+"Un ejecutivo cíclico reparte las tareas en un plan fijo sobre un ciclo menor…",
 "Es sencillo y predecible, pero poco flexible frente a cambios."
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: un ejecutivo cíclico reparte las tareas en un plan fijo sobre un ciclo menor, repetido. La segunda: es sencillo y predecible, pero poco flexible frente a cambios."
+"say": "La primera idea es esta: un ejecutivo cíclico reparte las tareas en un plan fijo sobre un ciclo menor, repetido. La segunda: es sencillo y predecible, pero poco flexible frente a cambios.",
+"_head": "En pocas ideas",
+"_items": [
+"Un ejecutivo cíclico reparte las tareas en un plan fijo sobre un ciclo menor, repetido.",
+"Es sencillo y predecible, pero poco flexible frente a cambios."
+]
 },
 {
 "t": "end",
@@ -2052,16 +2238,22 @@ window.REELS = [
 "say": "Vamos con tiempo de respuesta en el peor caso. La utilización da una idea, pero para estar seguro se calcula el tiempo de respuesta en el peor caso R_{i}: lo que tarda la tarea i desde que se activa hasta que acaba, cuando todas las de mayor prioridad se activan a la vez que ella (instante crítico). La tarea tarda su propio C_{i}, más el bloqueo B_{i} (si lo hay), más lo que le «roban» las de mayor prioridad hp(i): cada tarea j más prioritaria llega ⌈ R_{i}/T_{j}⌉ veces durante R_{i} y gasta C_{j} cada vez."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Tiempo de respuesta en el peor…",
 "items": [
-"La utilización da una idea, pero para estar seguro se calcula el tiempo de respuesta en el…",
-"La tarea tarda su propio C_{i}, más el bloqueo B_{i} (si lo hay), más lo que le «roban» las de…",
+"La utilización da una idea, pero para estar seguro se calcula el tiempo de…",
+"La tarea tarda su propio C_{i}, más el bloqueo B_{i} (si lo hay), más lo que le…",
 "Como R_{i} aparece en los dos lados, se resuelve iterando ."
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: la utilización da una idea, pero para estar seguro se calcula el tiempo de respuesta en el peor caso R_{i}: lo que tarda la tarea i desde que se activa hasta que acaba, cuando todas las de mayor prioridad se activan a la vez que ella (instante crítico). La segunda: la tarea tarda su propio C_{i}, más el bloqueo B_{i} (si lo hay), más lo que le «roban» las de mayor prioridad hp(i): cada tarea j más prioritaria llega ⌈ R_{i}/T_{j}⌉ veces durante R_{i} y gasta C_{j} cada vez. Y la tercera: como R_{i} aparece en los dos lados, se resuelve iterando."
+"say": "La primera idea es esta: la utilización da una idea, pero para estar seguro se calcula el tiempo de respuesta en el peor caso R_{i}: lo que tarda la tarea i desde que se activa hasta que acaba, cuando todas las de mayor prioridad se activan a la vez que ella (instante crítico). La segunda: la tarea tarda su propio C_{i}, más el bloqueo B_{i} (si lo hay), más lo que le «roban» las de mayor prioridad hp(i): cada tarea j más prioritaria llega ⌈ R_{i}/T_{j}⌉ veces durante R_{i} y gasta C_{j} cada vez. Y la tercera: como R_{i} aparece en los dos lados, se resuelve iterando.",
+"_head": "En pocas ideas",
+"_items": [
+"La utilización da una idea, pero para estar seguro se calcula el tiempo de respuesta en el…",
+"La tarea tarda su propio C_{i}, más el bloqueo B_{i} (si lo hay), más lo que le «roban» las de…",
+"Como R_{i} aparece en los dos lados, se resuelve iterando ."
+]
 },
 {
 "t": "end",
@@ -2091,16 +2283,22 @@ window.REELS = [
 "say": "Vamos con cómo iterar y qué es el bloqueo. Se empieza con R^{(0)}=C_{i}+B_{i}, se calcula R^{(k+1)}=C_{i}+B_{i}+Σ_{j}⌈ R^{(k)}/T_{j}⌉ C_{j} y se repite hasta que dos valores seguidos coincidan (convergió: ése es R_{i}) o se pase de D_{i} (no cumple). El bloqueo aparece cuando una tarea poco prioritaria tiene un recurso compartido que necesita una más prioritaria (inversión de prioridad)."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Cómo iterar y qué es el bloqueo",
 "items": [
-"Se empieza con R^{(0)}=C_{i}+B_{i}, se calcula R^{(k+1)}=C_{i}+B_{i}+Σ_{j}⌈ R^{(k)}/T_{j}⌉…",
-"El bloqueo aparece cuando una tarea poco prioritaria tiene un recurso compartido que necesita…",
-"Con el protocolo de techo inmediato (ICPP), el techo de un recurso es la mayor prioridad de…"
+"Se empieza con R^{(0)}=C_{i}+B_{i}, se calcula R^{(k+1)}=C_{i}+B_{i}+Σ_{j}⌈…",
+"El bloqueo aparece cuando una tarea poco prioritaria tiene un recurso…",
+"Con el protocolo de techo inmediato (ICPP), el techo de un recurso es la mayor…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: se empieza con R^{(0)}=C_{i}+B_{i}, se calcula R^{(k+1)}=C_{i}+B_{i}+Σ_{j}⌈ R^{(k)}/T_{j}⌉ C_{j} y se repite hasta que dos valores seguidos coincidan (convergió: ése es R_{i}) o se pase de D_{i} (no cumple). La segunda: el bloqueo aparece cuando una tarea poco prioritaria tiene un recurso compartido que necesita una más prioritaria (inversión de prioridad). Y la tercera: con el protocolo de techo inmediato (ICPP), el techo de un recurso es la mayor prioridad de las tareas que lo usan, y el bloqueo máximo B_{i} es la mayor sección crítica de una tarea de prioridad menor que i sobre un recurso cuyo techo es ≥ la prioridad de i."
+"say": "La primera idea es esta: se empieza con R^{(0)}=C_{i}+B_{i}, se calcula R^{(k+1)}=C_{i}+B_{i}+Σ_{j}⌈ R^{(k)}/T_{j}⌉ C_{j} y se repite hasta que dos valores seguidos coincidan (convergió: ése es R_{i}) o se pase de D_{i} (no cumple). La segunda: el bloqueo aparece cuando una tarea poco prioritaria tiene un recurso compartido que necesita una más prioritaria (inversión de prioridad). Y la tercera: con el protocolo de techo inmediato (ICPP), el techo de un recurso es la mayor prioridad de las tareas que lo usan, y el bloqueo máximo B_{i} es la mayor sección crítica de una tarea de prioridad menor que i sobre un recurso cuyo techo es ≥ la prioridad de i.",
+"_head": "En pocas ideas",
+"_items": [
+"Se empieza con R^{(0)}=C_{i}+B_{i}, se calcula R^{(k+1)}=C_{i}+B_{i}+Σ_{j}⌈ R^{(k)}/T_{j}⌉…",
+"El bloqueo aparece cuando una tarea poco prioritaria tiene un recurso compartido que necesita…",
+"Con el protocolo de techo inmediato (ICPP), el techo de un recurso es la mayor prioridad de…"
+]
 },
 {
 "t": "end",
@@ -2128,6 +2326,14 @@ window.REELS = [
 "d": 6,
 "cap": "B_{i} es el bloqueo por recursos y hp(i) el conjunto de tareas de mayor prioridad.",
 "say": "Vamos con tiempo de respuesta. El tiempo de respuesta de una tarea es el tiempo desde que se activa hasta que termina, incluyendo interferencias de otras tareas y bloqueos. B_{i} es el bloqueo por recursos y hp(i) el conjunto de tareas de mayor prioridad."
+},
+{
+"t": "img",
+"src": "reels-img/t9-4.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Sube el paso: cada iteración reemplaza R en la ecuación hasta converger.",
+"say": "Mira esta figura del tema. Sube el paso: cada iteración reemplaza R en la ecuación hasta converger."
 },
 {
 "t": "tex",
@@ -2177,15 +2383,20 @@ window.REELS = [
 "say": "Vamos con bloqueo. El tiempo de bloqueo B_{i} se acota con el protocolo elegido. Sin protocolo, el bloqueo puede ser ilimitado, y eso invalida cualquier análisis de plazos."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Bloqueo",
 "items": [
 "El tiempo de bloqueo B_{i} se acota con el protocolo elegido.",
-"Sin protocolo, el bloqueo puede ser ilimitado, y eso invalida cualquier análisis de plazos."
+"Sin protocolo, el bloqueo puede ser ilimitado, y eso invalida cualquier…"
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: el tiempo de bloqueo B_{i} se acota con el protocolo elegido. La segunda: sin protocolo, el bloqueo puede ser ilimitado, y eso invalida cualquier análisis de plazos."
+"say": "La primera idea es esta: el tiempo de bloqueo B_{i} se acota con el protocolo elegido. La segunda: sin protocolo, el bloqueo puede ser ilimitado, y eso invalida cualquier análisis de plazos.",
+"_head": "En pocas ideas",
+"_items": [
+"El tiempo de bloqueo B_{i} se acota con el protocolo elegido.",
+"Sin protocolo, el bloqueo puede ser ilimitado, y eso invalida cualquier análisis de plazos."
+]
 },
 {
 "t": "end",
@@ -2212,6 +2423,14 @@ window.REELS = [
 "d": 6,
 "cap": "Se resuelve iterando: hasta que R^{(k+1)}=R^{(k)} (converge: el sistema cumple si además R_{i}≤ D_{i}) o hasta que R^{(k+1)}>D_{i} (no cumple).",
 "say": "Vamos con fórmulas y conceptos que hay que saber · Tiempos de respuesta, bloqueo y…. Tiempo de respuesta en el peor caso (ecuación de Joseph y Pandya con bloqueo): donde hp(i) es el conjunto de tareas de mayor prioridad que i. Se resuelve iterando: hasta que R^{(k+1)}=R^{(k)} (converge: el sistema cumple si además R_{i}≤ D_{i}) o hasta que R^{(k+1)}>D_{i} (no cumple)."
+},
+{
+"t": "img",
+"src": "reels-img/t9-6.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
 },
 {
 "t": "tex",
@@ -2312,15 +2531,20 @@ window.REELS = [
 "say": "Vamos con tiempo de respuesta de τ_B, paso a paso. El tiempo de respuesta en el peor caso se calcula por iteración: se parte de C + B y se suman las interferencias de las tareas más prioritarias hasta que el valor no cambie. La figura dibuja el peor caso como una línea de tiempo."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Tiempo de respuesta de τ_B…",
 "items": [
-"El tiempo de respuesta en el peor caso se calcula por iteración: se parte de C + B y se suman…",
+"El tiempo de respuesta en el peor caso se calcula por iteración: se parte de C…",
 "La figura dibuja el peor caso como una línea de tiempo."
 ],
 "d": 9,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: el tiempo de respuesta en el peor caso se calcula por iteración: se parte de C + B y se suman las interferencias de las tareas más prioritarias hasta que el valor no cambie. La segunda: la figura dibuja el peor caso como una línea de tiempo."
+"say": "La primera idea es esta: el tiempo de respuesta en el peor caso se calcula por iteración: se parte de C + B y se suman las interferencias de las tareas más prioritarias hasta que el valor no cambie. La segunda: la figura dibuja el peor caso como una línea de tiempo.",
+"_head": "En pocas ideas",
+"_items": [
+"El tiempo de respuesta en el peor caso se calcula por iteración: se parte de C + B y se suman…",
+"La figura dibuja el peor caso como una línea de tiempo."
+]
 },
 {
 "t": "text",
@@ -2357,16 +2581,22 @@ window.REELS = [
 "say": "Vamos con tiempo de respuesta iterando: R = C + Σ⌈R/T⌉C. El análisis de tiempos de respuesta se resuelve iterando una ecuación hasta que el valor no cambia; aquí un conjunto de tres tareas con RM. Vídeos para aprender y practicar."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Tiempo de respuesta iterando: R…",
 "items": [
-"El análisis de tiempos de respuesta se resuelve iterando una ecuación hasta que el valor no…",
+"El análisis de tiempos de respuesta se resuelve iterando una ecuación hasta que…",
 "Vídeos para aprender y practicar",
-"Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios…"
+"Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: el análisis de tiempos de respuesta se resuelve iterando una ecuación hasta que el valor no cambia; aquí un conjunto de tres tareas con RM. La segunda: vídeos para aprender y practicar. Y la tercera: vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios parecidos paso a paso."
+"say": "La primera idea es esta: el análisis de tiempos de respuesta se resuelve iterando una ecuación hasta que el valor no cambia; aquí un conjunto de tres tareas con RM. La segunda: vídeos para aprender y practicar. Y la tercera: vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios parecidos paso a paso.",
+"_head": "En pocas ideas",
+"_items": [
+"El análisis de tiempos de respuesta se resuelve iterando una ecuación hasta que el valor no…",
+"Vídeos para aprender y practicar",
+"Vídeos de YouTube de distintos canales que explican el mismo tema o resuelven ejercicios…"
+]
 },
 {
 "t": "end",
@@ -2436,16 +2666,22 @@ window.REELS = [
 "say": "Vamos con lógica difusa: pertenencia parcial. En lógica clásica, la temperatura es «alta» o no lo es. En lógica difusa hay grados: 22 °C puede ser «tibia» con grado 0,6 y «caliente» con grado 0,1."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Lógica difusa: pertenencia…",
 "items": [
 "En lógica clásica, la temperatura es «alta» o no lo es.",
-"En lógica difusa hay grados: 22 °C puede ser «tibia» con grado 0,6 y «caliente» con grado 0,1.",
-"Ese grado entre 0 y 1 es la función de pertenencia μ, que suele ser un triángulo…"
+"En lógica difusa hay grados: 22 °C puede ser «tibia» con grado 0,6 y «caliente»…",
+"Ese grado entre 0 y 1 es la función de pertenencia μ, que suele ser un…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: en lógica clásica, la temperatura es «alta» o no lo es. La segunda: en lógica difusa hay grados: 22 °C puede ser «tibia» con grado 0,6 y «caliente» con grado 0,1. Y la tercera: ese grado entre 0 y 1 es la función de pertenencia μ, que suele ser un triángulo (μ_{triangle}(x;a,b,c): sube de a a b y baja de b a c) o un trapecio."
+"say": "La primera idea es esta: en lógica clásica, la temperatura es «alta» o no lo es. La segunda: en lógica difusa hay grados: 22 °C puede ser «tibia» con grado 0,6 y «caliente» con grado 0,1. Y la tercera: ese grado entre 0 y 1 es la función de pertenencia μ, que suele ser un triángulo (μ_{triangle}(x;a,b,c): sube de a a b y baja de b a c) o un trapecio.",
+"_head": "En pocas ideas",
+"_items": [
+"En lógica clásica, la temperatura es «alta» o no lo es.",
+"En lógica difusa hay grados: 22 °C puede ser «tibia» con grado 0,6 y «caliente» con grado 0,1.",
+"Ese grado entre 0 y 1 es la función de pertenencia μ, que suele ser un triángulo…"
+]
 },
 {
 "t": "end",
@@ -2475,16 +2711,22 @@ window.REELS = [
 "say": "Vamos con sugeno y kNN. Para obtener una salida numérica se combinan las reglas con la media ponderada de Sugeno : z^{*}=(Σ w_{i}z_{i})/(Σ w_{i}), con z_{i} la salida de cada regla y w_{i} su grado de activación. Fuera de la lógica difusa, el clasificador kNN (k vecinos más cercanos) decide la clase de un punto nuevo mirando las clases de sus k puntos más próximos y eligiendo la más frecuente; la cercanía se mide con la distancia euclídea d=√(Σ_{j}(x_{j}-y_{j})^{2})."
 },
 {
-"t": "steps",
-"head": "En pocas ideas",
+"t": "mapa",
+"head": "Sugeno y kNN",
 "items": [
-"Para obtener una salida numérica se combinan las reglas con la media ponderada de Sugeno …",
-"Fuera de la lógica difusa, el clasificador kNN (k vecinos más cercanos) decide la clase de un…",
-"No hay «entrenamiento»: basta guardar los datos, y el coste está en calcular distancias al…"
+"Para obtener una salida numérica se combinan las reglas con la media ponderada…",
+"Fuera de la lógica difusa, el clasificador kNN (k vecinos más cercanos) decide…",
+"No hay «entrenamiento»: basta guardar los datos, y el coste está en calcular…"
 ],
 "d": 11,
 "cap": "Léelo una vez y explícalo con tus palabras: así se queda.",
-"say": "La primera idea es esta: para obtener una salida numérica se combinan las reglas con la media ponderada de Sugeno : z^{*}=(Σ w_{i}z_{i})/(Σ w_{i}), con z_{i} la salida de cada regla y w_{i} su grado de activación. La segunda: fuera de la lógica difusa, el clasificador kNN (k vecinos más cercanos) decide la clase de un punto nuevo mirando las clases de sus k puntos más próximos y eligiendo la más frecuente; la cercanía se mide con la distancia euclídea d=√(Σ_{j}(x_{j}-y_{j})^{2}). Y la tercera: no hay «entrenamiento»: basta guardar los datos, y el coste está en calcular distancias al clasificar."
+"say": "La primera idea es esta: para obtener una salida numérica se combinan las reglas con la media ponderada de Sugeno : z^{*}=(Σ w_{i}z_{i})/(Σ w_{i}), con z_{i} la salida de cada regla y w_{i} su grado de activación. La segunda: fuera de la lógica difusa, el clasificador kNN (k vecinos más cercanos) decide la clase de un punto nuevo mirando las clases de sus k puntos más próximos y eligiendo la más frecuente; la cercanía se mide con la distancia euclídea d=√(Σ_{j}(x_{j}-y_{j})^{2}). Y la tercera: no hay «entrenamiento»: basta guardar los datos, y el coste está en calcular distancias al clasificar.",
+"_head": "En pocas ideas",
+"_items": [
+"Para obtener una salida numérica se combinan las reglas con la media ponderada de Sugeno …",
+"Fuera de la lógica difusa, el clasificador kNN (k vecinos más cercanos) decide la clase de un…",
+"No hay «entrenamiento»: basta guardar los datos, y el coste está en calcular distancias al…"
+]
 },
 {
 "t": "end",
@@ -2597,6 +2839,14 @@ window.REELS = [
 "d": 6,
 "cap": "Defuzzificación de Sugeno (media ponderada): donde w_{i} es el grado de activación de la regla i y z_{i} su salida.",
 "say": "Vamos con fórmulas y conceptos que hay que saber · Lógica difusa y kNN. Funciones de pertenencia: Operadores: Y → mín(μ_{1},μ_{2}) (o μ_{1}·μ_{2}) · O → máx(μ_{1},μ_{2}) · NO → 1-μ. Defuzzificación de Sugeno (media ponderada): donde w_{i} es el grado de activación de la regla i y z_{i} su salida."
+},
+{
+"t": "img",
+"src": "reels-img/t10-6.webp",
+"head": "Míralo en la figura",
+"d": 9,
+"cap": "Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen.",
+"say": "Mira esta figura del tema. Mueve los controles y observa cómo cambia el resultado: es el mismo cálculo que hay que saber hacer a mano en el examen."
 },
 {
 "t": "tex",
