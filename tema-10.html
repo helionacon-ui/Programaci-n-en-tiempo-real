@@ -123,7 +123,8 @@ details.fold>summary::-webkit-details-marker{display:none}
 details.fold>summary{flex-wrap:wrap}details.fold>summary small{font-weight:400;color:var(--muted);font-size:.85em}@media (max-width:600px){details.fold>summary small{flex-basis:100%}}
 details.fold>.fold-in{padding:0 16px 14px}
 @media print{details.fold>.fold-in{display:block!important}}
-</style></head>
+</style><style id="nota-css">table.nota td.sym{white-space:nowrap;font-size:1.05em;background:color-mix(in srgb,var(--tc,var(--accent)) 8%,transparent)}table.nota td:nth-child(2){color:var(--muted);font-style:italic}.nota-ir{margin:6px 0 18px;text-align:right}.nota-ir a{font-weight:600}details.simb>summary .sx{font-size:.8em;padding:2px 8px;border-radius:999px;background:color-mix(in srgb,var(--tc,var(--accent)) 15%,transparent)}.nota-sum{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px;margin:10px 0 18px}.nota-sum a{display:block;border:1px solid var(--line);border-radius:10px;padding:9px 12px;text-decoration:none;background:var(--surface)}.nota-sum a small{display:block;color:var(--muted)}</style>
+</head>
 <body>
 <div class="hub-bar" style="max-width:1180px;margin:0 auto;padding:10px 16px 0"><a href="https://helionacon-ui.github.io/GIEIA-UPCT/" style="display:inline-flex;align-items:center;gap:6px;font:600 13.5px/1 system-ui,sans-serif;padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg);text-decoration:none">← Todas las guías GIEyA</a><p class="fecha" style="margin:6px 0 0;max-width:none;font:13px/1.45 system-ui,sans-serif;color:var(--muted)">Datos tomados del curso <time datetime="2020-09">2020/21</time> (apuntes y programas de teoría, boletines de ejercicios, prácticas, referencia de C++ del examen y exámenes de 2016 a 2018) · página creada en noviembre de 2026</p></div>
 <div class="crumb"><a href="index.html">Programación de Sistemas en Tiempo Real</a><span class="sep">›</span><span>Tiempo real: planificación y algoritmos</span><span class="sep">›</span><span>T10 · Lógica difusa y kNN</span></div><a aria-label="Volver arriba" class="totop" href="#top" id="totop">↑</a>
@@ -134,6 +135,7 @@ details.fold>.fold-in{padding:0 16px 14px}
 <a href="plan.html" style="--tc:var(--c0)">Cómo es la evaluación</a>
 <a href="index.html#progreso" style="--tc:var(--c0)">Tu progreso</a>
 <div class="grp">C++ moderno: de los objetos a la concurrencia</div>
+<a href="notacion.html" style="--tc:var(--c0)">T0 Notación y símbolos</a>
 <a href="tema-01.html" style="--tc:var(--c2)">T1 Del problema al programa</a>
 <a href="tema-02.html" style="--tc:var(--c3)">T2 La biblioteca estándar: string, vector y map</a>
 <a href="tema-03.html" style="--tc:var(--c4)">T3 Programación basada en objetos</a>
@@ -163,6 +165,23 @@ details.fold>.fold-in{padding:0 16px 14px}
 <main>
 <section class="sec tema" style="--tc:var(--c3);--tcs:var(--c3s)">
 <div class="sh"><span aria-hidden="true" class="badge">10</span><div class="shx"><p class="kick">Tiempo real: planificación y algoritmos · Tema 10</p><h2 id="t10">Lógica difusa y kNN</h2><div class="tags"><span class="tag">Tiempo real: planificación y algoritmos</span><span class="tag">Tiempo real</span></div></div></div><div class="min1"><p class="ft">Lo esencial en 1 minuto</p><ul><li><b>Lógica difusa: pertenencia parcial:</b> En lógica clásica, la temperatura es «alta» o no lo es.</li><li><b>Sugeno y kNN:</b> Para obtener una salida numérica se combinan las reglas con la media ponderada de Sugeno : z<sup>*</sup>=(Σ w<sub>i</sub>z<sub>i</sub>)/(Σ w<sub>i</sub>), con z<sub>i</sub> la salida de…</li><li><b>k-vecinos más cercanos (kNN):</b> KNN clasifica un dato según la clase mayoritaria de sus k vecinos más cercanos en el espacio de atributos.</li></ul><div class="go"><a href="reels.html#r-t10-1">▶ Reels del tema →</a></div></div>
+<details class="fold simb" id="simbolos-t10"><summary><span class="sx">Aa</span>Símbolos de este tema <small>cómo se lee cada uno · 12 símbolos</small></summary><div class="fold-in">
+<div class="tw"><table class="nota"><thead><tr><th>Símbolo</th><th>Cómo se lee</th><th>Qué significa</th></tr></thead><tbody>
+<tr><td class="sym">\(\mu\)</td><td>«mu»</td><td>Grado de pertenencia (lógica difusa).</td></tr>
+<tr><td class="sym">\(w_i\)</td><td>«uve doble sub i»</td><td>Peso del vecino \(i\) (kNN).</td></tr>
+<tr><td class="sym">\(O\)</td><td>«o mayúscula»</td><td>Orden de complejidad.</td></tr>
+<tr><td class="sym">RM / DM / EDF</td><td>«erre eme…»</td><td>Planificadores: Rate Monotonic, Deadline Monotonic, Earliest Deadline First.</td></tr>
+<tr><td class="sym">-&gt;</td><td>«flecha»</td><td>Acceso a un miembro a través de un puntero.</td></tr>
+<tr><td class="sym">\(\sum\)</td><td>«sumatorio de…»</td><td>Sumatorio: sumas el término para cada valor del índice, desde el de abajo hasta el de arriba.</td></tr>
+<tr><td class="sym">\(\int\)</td><td>«integral de…»</td><td>Integral: suma continua; el área bajo la curva entre los límites.</td></tr>
+<tr><td class="sym">\(\frac{d}{dx}\)</td><td>«de de equis»</td><td>Derivada respecto a \(x\): ritmo de cambio.</td></tr>
+<tr><td class="sym">\(\in\)</td><td>«pertenece a»</td><td>Pertenece a (es un elemento de).</td></tr>
+<tr><td class="sym">\(\Rightarrow\)</td><td>«implica» / «entonces»</td><td>Implica: si pasa lo de la izquierda, pasa lo de la derecha.</td></tr>
+<tr><td class="sym">\(\max\)</td><td>«máximo»</td><td>El mayor de los valores.</td></tr>
+<tr><td class="sym">\(\min\)</td><td>«mínimo»</td><td>El menor de los valores.</td></tr>
+</tbody></table></div>
+<p class="nota-ir"><a href="notacion.html#n-10">Notación de toda la asignatura →</a></p></div></details>
+
 <details class="fold"><summary>Explicación desde cero <small>para empezar el tema</small></summary><div class="fold-in"><div class="zero"><p class="ft">Desde cero</p><p class="obj"><b>Objetivo:</b> implementar un controlador difuso de Sugeno y un clasificador por vecinos más próximos, que son los dos algoritmos propios de la asignatura.</p><ul>
 <li>La <b>lógica difusa</b> (Zadeh, 1965) sustituye la pertenencia binaria por un <b>grado de pertenencia</b> entre 0 y 1. Una temperatura de 24 ºC puede ser «templada» con grado 0,7 y «caliente» con grado 0,3 a la vez. Sirve para expresar control en forma de reglas del lenguaje natural, sin necesitar un modelo matemático de la planta.</li>
 <li>Un sistema difuso tiene tres etapas: <b>fuzzificación</b> (convertir la entrada numérica en grados de pertenencia a los conjuntos), <b>inferencia</b> (evaluar las reglas) y <b>defuzzificación</b> (volver a un número, el valor <i>crisp</i>).</li>
